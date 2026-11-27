@@ -1,0 +1,42 @@
+test_booking_case (test_homefix.HomeFixTests.test_booking_case) ... ok
+test_booking_missing (test_homefix.HomeFixTests.test_booking_missing) ... ok
+test_booking_privacy (test_homefix.HomeFixTests.test_booking_privacy) ... ok
+test_bookings_size (test_homefix.HomeFixTests.test_bookings_size) ... ok
+test_budget (test_homefix.HomeFixTests.test_budget) ... ok
+test_budget_override (test_homefix.HomeFixTests.test_budget_override) ... ok
+test_catalog_size (test_homefix.HomeFixTests.test_catalog_size) ... ok
+test_cli_callback (test_homefix.HomeFixTests.test_cli_callback) ... ok
+test_direct (test_homefix.HomeFixTests.test_direct) ... ok
+test_email (test_homefix.HomeFixTests.test_email) ... ok
+test_email_history (test_homefix.HomeFixTests.test_email_history) ... ok
+test_fridge (test_homefix.HomeFixTests.test_fridge) ... ok
+test_greeting (test_homefix.HomeFixTests.test_greeting) ... ok
+test_history_bound (test_homefix.HomeFixTests.test_history_bound) ... ok
+test_identifier (test_homefix.HomeFixTests.test_identifier) ... ok
+test_inclusive_budget (test_homefix.HomeFixTests.test_inclusive_budget) ... ok
+test_interrupt (test_homefix.HomeFixTests.test_interrupt) ... ok
+test_interrupt_bad (test_homefix.HomeFixTests.test_interrupt_bad) ... ok
+test_memory (test_homefix.HomeFixTests.test_memory) ... ok
+test_mixed_interrupt (test_homefix.HomeFixTests.test_mixed_interrupt) ... ok
+test_no_silent_identity_reuse (test_homefix.HomeFixTests.test_no_silent_identity_reuse) ... ok
+test_parallel_intent (test_homefix.HomeFixTests.test_parallel_intent) ... ok
+test_pending_guard (test_homefix.HomeFixTests.test_pending_guard) ... ok
+test_plumbing (test_homefix.HomeFixTests.test_plumbing) ... ok
+test_policy_no_interrupt (test_homefix.HomeFixTests.test_policy_no_interrupt) ... ok
+test_referential_integrity (test_homefix.HomeFixTests.test_referential_integrity) ... ok
+test_reset (test_homefix.HomeFixTests.test_reset) ... ok
+test_safety (test_homefix.HomeFixTests.test_safety) ... ok
+test_same_day (test_homefix.HomeFixTests.test_same_day) ... ok
+test_stale_branch (test_homefix.HomeFixTests.test_stale_branch) ... ok
+test_strict_budget (test_homefix.HomeFixTests.test_strict_budget) ... ok
+test_tracking (test_homefix.HomeFixTests.test_tracking) ... ok
+test_unknown_service (test_homefix.HomeFixTests.test_unknown_service) ... ok
+test_interrupt_resume (test_native.NativeGraphTests.test_interrupt_resume) ... skipped 'LangGraph not installed'
+test_memory (test_native.NativeGraphTests.test_memory) ... skipped 'LangGraph not installed'
+test_parallel_and_reset (test_native.NativeGraphTests.test_parallel_and_reset) ... skipped 'LangGraph not installed'
+test_parallel_interrupt (test_native.NativeGraphTests.test_parallel_interrupt) ... skipped 'LangGraph not installed'
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.010s
+
+OK (skipped=4)

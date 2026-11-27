@@ -1,0 +1,541 @@
+{
+  "summary": {
+    "cases": 24,
+    "route_pass": 24,
+    "answer_pass": 24,
+    "interrupt_pass": 24,
+    "median_latency_ms": 0.1103,
+    "retrieval_cases": 8,
+    "top1": 8,
+    "mrr": 1.0,
+    "provider_calls": 0
+  },
+  "scenarios": [
+    {
+      "case": "greeting",
+      "query": "hi",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "Hello",
+      "answer": "Hello! I can help discover home repair services or check a demo booking.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.8076
+    },
+    {
+      "case": "ac",
+      "query": "AC not cooling",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC001",
+      "answer": "AC Cooling Diagnostic (SVC001). Category: AC. Visit fee: INR 499. Rating: 4.8/5 (synthetic). Approximate duration: 45 minutes. Tags: same-day, inspection. Technician inspects an air conditioner that is not cooling, weak airflow, or warm air. Parts and refrigerant are separate after approval.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 1.5723
+    },
+    {
+      "case": "plumber",
+      "query": "find plumber under 1000",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC002",
+      "answer": "Emergency Plumbing Visit (SVC002). Category: Plumbing. Visit fee: INR 799. Rating: 4.7/5 (synthetic). Approximate duration: 60 minutes. Tags: emergency, same-day. Professional assessment of burst pipes, active water leaks, dripping taps and blocked drains. Materials quoted separately.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1528
+    },
+    {
+      "case": "electric",
+      "query": "breaker keeps tripping",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC003",
+      "answer": "Electrical Safety Inspection (SVC003). Category: Electrical. Visit fee: INR 699. Rating: 4.9/5 (synthetic). Approximate duration: 45 minutes. Tags: same-day, inspection. Qualified electrician checks tripping breakers, faulty sockets and electrical faults. No live-wire DIY work.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1754
+    },
+    {
+      "case": "washer",
+      "query": "washing machine will not spin",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC004",
+      "answer": "Washing Machine Diagnostic (SVC004). Category: Appliance. Visit fee: INR 549. Rating: 4.6/5 (synthetic). Approximate duration: 50 minutes. Tags: inspection. Diagnose washer that will not spin or drain, noisy drum or a water inlet fault. Replacement parts require approval.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1538
+    },
+    {
+      "case": "fridge",
+      "query": "fridge repair",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC005",
+      "answer": "Refrigerator Diagnostic (SVC005). Category: Appliance. Visit fee: INR 649. Rating: 4.8/5 (synthetic). Approximate duration: 50 minutes. Tags: same-day, inspection. Inspect a fridge or freezer with inconsistent temperature, unusual noise or frost buildup. Food safety advice is not included.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0968
+    },
+    {
+      "case": "purifier",
+      "query": "water purifier maintenance",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC006",
+      "answer": "Water Purifier Service (SVC006). Category: Water. Visit fee: INR 449. Rating: 4.7/5 (synthetic). Approximate duration: 45 minutes. Tags: maintenance. Routine RO purifier inspection and filter assessment for low flow. Filter replacement cost is extra.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1344
+    },
+    {
+      "case": "door",
+      "query": "door hinge repair",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC007",
+      "answer": "Door and Lock Repair (SVC007). Category: Carpentry. Visit fee: INR 599. Rating: 4.5/5 (synthetic). Approximate duration: 40 minutes. Tags: same-day. Repair jammed doors, loose hinges and damaged handles. Lockout work requires proof of authorization.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1109
+    },
+    {
+      "case": "cleaning",
+      "query": "deep home cleaning",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC008",
+      "answer": "Deep Home Cleaning (SVC008). Category: Cleaning. Visit fee: INR 1999. Rating: 4.8/5 (synthetic). Approximate duration: 180 minutes. Tags: scheduled, maintenance. Scheduled cleaning for kitchens, bathrooms and living areas; final price depends on property size.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1096
+    },
+    {
+      "case": "budget",
+      "query": "AC under 400",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "No matching service",
+      "answer": "No matching service found in the demo catalog. Try another symptom or budget.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0829
+    },
+    {
+      "case": "same_day",
+      "query": "same-day cleaning",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "No matching service",
+      "answer": "No matching service found in the demo catalog. Try another symptom or budget.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0914
+    },
+    {
+      "case": "irrelevant",
+      "query": "quantum teleportation",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "No matching service",
+      "answer": "No matching service found in the demo catalog. Try another symptom or budget.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1938
+    },
+    {
+      "case": "id",
+      "query": "track BKG-201",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "Technician En Route",
+      "answer": "Booking BKG-201: AC Cooling Diagnostic. Status: Technician En Route. Visit fee: INR 499. Scheduled slot: 2026-11-21 10:00 IST. Technician: Tech A. Tracking ID: HF201TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.3701
+    },
+    {
+      "case": "tracking",
+      "query": "track HF202TRK",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "BKG-202",
+      "answer": "Booking BKG-202: Emergency Plumbing Visit. Status: Confirmed. Visit fee: INR 799. Scheduled slot: 2026-11-21 14:00 IST. Technician: Unassigned. Tracking ID: HF202TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0283
+    },
+    {
+      "case": "email",
+      "query": "track neha@example.com",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "BKG-203",
+      "answer": "Booking BKG-203: Electrical Safety Inspection. Status: Technician Assigned. Visit fee: INR 699. Scheduled slot: 2026-11-21 16:00 IST. Technician: Tech C. Tracking ID: HF203TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0255
+    },
+    {
+      "case": "unknown",
+      "query": "track BKG-999",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "No booking found",
+      "answer": "No booking found. Please double-check your booking ID, tracking ID or demo email.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0149
+    },
+    {
+      "case": "clarification",
+      "query": "where is my booking",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "BKG-204",
+      "answer": "Booking BKG-204: Washing Machine Diagnostic. Status: Completed. Visit fee: INR 549. Scheduled slot: 2026-11-20 11:00 IST. Technician: Tech D. Tracking ID: HF204TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": true,
+      "interrupt_observed": true,
+      "interrupt_pass": true,
+      "latency_ms": 0.0285
+    },
+    {
+      "case": "invalid_resume",
+      "query": "track booking",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "Invalid identifier",
+      "answer": "Invalid identifier. Please start a fresh booking query.",
+      "answer_pass": true,
+      "interrupt_expected": true,
+      "interrupt_observed": true,
+      "interrupt_pass": true,
+      "latency_ms": 0.014
+    },
+    {
+      "case": "mixed",
+      "query": "find plumber and check BKG-203",
+      "expected_route": [
+        "service_agent",
+        "booking_agent"
+      ],
+      "actual_route": [
+        "service_agent",
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC002|BKG-203",
+      "answer": "Emergency Plumbing Visit (SVC002). Category: Plumbing. Visit fee: INR 799. Rating: 4.7/5 (synthetic). Approximate duration: 60 minutes. Tags: emergency, same-day. Professional assessment of burst pipes, active water leaks, dripping taps and blocked drains. Materials quoted separately.\n\nBooking BKG-203: Electrical Safety Inspection. Status: Technician Assigned. Visit fee: INR 699. Scheduled slot: 2026-11-21 16:00 IST. Technician: Tech C. Tracking ID: HF203TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1563
+    },
+    {
+      "case": "mixed_interrupt",
+      "query": "recommend AC service and check my booking",
+      "expected_route": [
+        "service_agent",
+        "booking_agent"
+      ],
+      "actual_route": [
+        "service_agent",
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "SVC001|BKG-203",
+      "answer": "AC Cooling Diagnostic (SVC001). Category: AC. Visit fee: INR 499. Rating: 4.8/5 (synthetic). Approximate duration: 45 minutes. Tags: same-day, inspection. Technician inspects an air conditioner that is not cooling, weak airflow, or warm air. Parts and refrigerant are separate after approval.\n\nBooking BKG-203: Electrical Safety Inspection. Status: Technician Assigned. Visit fee: INR 699. Scheduled slot: 2026-11-21 16:00 IST. Technician: Tech C. Tracking ID: HF203TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": true,
+      "interrupt_observed": true,
+      "interrupt_pass": true,
+      "latency_ms": 0.4849
+    },
+    {
+      "case": "policy",
+      "query": "refund policy",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "80%",
+      "answer": "Illustrative HomeFix policies (not actual commercial terms).\nAPPOINTMENT OPTIONS: scheduled visit; same-day slots subject to confirmation; emergency plumbing assessment subject to coverage. Prices are visit charges only; parts require a separate approved quote.\nCANCELLATION & REFUND: Confirmed before assignment: 100% of visit fee, 1-2 business days. Technician assigned but not en route: 80%, 2-3 business days. En route: 50%, 2-3 business days. Completed: review by human support, no automatic refund. Cancelled: check the original cancellation status with support.\nESCALATION: contact human service support for complaints, refunds, disputes and rescheduling. This assistant does not change bookings, charge money or dispatch technicians.\nSAFETY: for active electrical fire, gas smell or immediate danger, leave the affected area and contact local emergency services or a qualified professional. Do not attempt live electrical or gas repair.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.2476
+    },
+    {
+      "case": "safety",
+      "query": "gas leak repair",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "immediate danger",
+      "answer": "If there is immediate danger, leave the affected area and contact local emergency services or a qualified professional. Do not attempt gas or live electrical repairs.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0189
+    },
+    {
+      "case": "cost_filter",
+      "query": "find fridge under 600",
+      "expected_route": [
+        "service_agent"
+      ],
+      "actual_route": [
+        "service_agent"
+      ],
+      "route_pass": true,
+      "expected": "No matching service",
+      "answer": "No matching service found in the demo catalog. Try another symptom or budget.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.1031
+    },
+    {
+      "case": "status_cancel",
+      "query": "track BKG-205",
+      "expected_route": [
+        "booking_agent"
+      ],
+      "actual_route": [
+        "booking_agent"
+      ],
+      "route_pass": true,
+      "expected": "Cancelled",
+      "answer": "Booking BKG-205: Water Purifier Service. Status: Cancelled. Visit fee: INR 449. Scheduled slot: 2026-11-20 15:00 IST. Technician: Unassigned. Tracking ID: HF205TRK. This is a synthetic booking snapshot, not a live dispatch update.",
+      "answer_pass": true,
+      "interrupt_expected": false,
+      "interrupt_observed": false,
+      "interrupt_pass": true,
+      "latency_ms": 0.0217
+    }
+  ],
+  "retrieval": [
+    {
+      "query": "AC not cooling",
+      "expected": "SVC001",
+      "returned": [
+        "SVC001"
+      ],
+      "scores": [
+        0.6547
+      ],
+      "rank": 1
+    },
+    {
+      "query": "find plumber under 1000",
+      "expected": "SVC002",
+      "returned": [
+        "SVC002"
+      ],
+      "scores": [
+        0.169
+      ],
+      "rank": 1
+    },
+    {
+      "query": "breaker keeps tripping",
+      "expected": "SVC003",
+      "returned": [
+        "SVC003"
+      ],
+      "scores": [
+        0.1849
+      ],
+      "rank": 1
+    },
+    {
+      "query": "washing machine will not spin",
+      "expected": "SVC004",
+      "returned": [
+        "SVC004"
+      ],
+      "scores": [
+        0.5587
+      ],
+      "rank": 1
+    },
+    {
+      "query": "fridge repair",
+      "expected": "SVC005",
+      "returned": [
+        "SVC005"
+      ],
+      "scores": [
+        0.3333
+      ],
+      "rank": 1
+    },
+    {
+      "query": "water purifier maintenance",
+      "expected": "SVC006",
+      "returned": [
+        "SVC006"
+      ],
+      "scores": [
+        0.6093
+      ],
+      "rank": 1
+    },
+    {
+      "query": "door hinge repair",
+      "expected": "SVC007",
+      "returned": [
+        "SVC007"
+      ],
+      "scores": [
+        0.3939
+      ],
+      "rank": 1
+    },
+    {
+      "query": "deep home cleaning",
+      "expected": "SVC008",
+      "returned": [
+        "SVC008"
+      ],
+      "scores": [
+        0.7593
+      ],
+      "rank": 1
+    }
+  ]
+}

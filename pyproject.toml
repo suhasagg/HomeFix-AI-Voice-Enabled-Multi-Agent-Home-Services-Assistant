@@ -1,0 +1,24 @@
+[project]
+name = "homefix"
+version = "0.1.0"
+description = "HomeFix AI — voice-enabled home services discovery and booking support"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.6,<2",
+    "langchain-core>=0.3,<2",
+    "langchain-openai>=0.3,<2",
+    "langchain-chroma>=0.2,<2",
+    "chromadb>=0.5,<2",
+    "openai>=1.50,<3",
+    "python-dotenv>=1,<2",
+    "pydantic>=2,<3",
+]
+[project.optional-dependencies]
+voice = ["numpy>=1.26", "sounddevice>=0.5", "soundfile>=0.12"]
+[project.scripts]
+homefix = "homefix.main:main"
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+include = ["homefix*"]
