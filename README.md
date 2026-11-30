@@ -286,4 +286,3 @@ The lookup identifiers are not authentication credentials. A real deployment mus
 
 **Troubleshooting:** install dependencies in the active environment if imports fail; configure a valid API key for authentication errors; verify local audio permissions and device selection if microphone/playback fails. Offline tests never require an API key. Run from the repository root so the `analysis` module and test files are importable.
 
-**Validation status:** the local engine and its tests were executed successfully. Native LangGraph, Chroma semantic search, OpenAI model calls and audio hardware were not available for end-to-end execution in the build environment. The native tests and provider adapters are included for verification after installation; no live execution claim is made.
